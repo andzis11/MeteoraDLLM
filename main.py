@@ -3,6 +3,11 @@
 Meridian-Enhanced LP Bot - Main Entry Point
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import asyncio
 import logging
 from dotenv import load_dotenv
